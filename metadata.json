@@ -1,0 +1,7 @@
+{
+  "name": "Medical Settlement Hub",
+  "description": "A comprehensive medical examination settlement system featuring payment collection, refund processing (red/blue logic), and e-invoice management with simulated customer-facing display support.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
